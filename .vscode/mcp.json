@@ -1,6 +1,6 @@
 {
 	"servers": {
-		"安德魯的部落格 (remote)": {
+		"安德魯的部落格": {
 			"url": "https://columns-lab.chicken-house.net/api/mcp/",
 			"type": "http"
 		}
