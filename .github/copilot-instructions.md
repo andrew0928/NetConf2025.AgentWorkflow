@@ -25,6 +25,7 @@ Commit message requirements:
 作業流程:
 
 A. **測驗範圍確認** (init)
+作業程序請參考 prompt: #file: .github/prompts/quiz.init.prompt.md
 
 確認測驗資訊
 確認方法與目標
@@ -35,6 +36,7 @@ A. **測驗範圍確認** (init)
 
 
 B. **測驗前準備** (prepare)
+作業程序請參考 prompt: #file: .github/prompts/quiz.prepare.prompt.md
 
 依據上個步驟確認過的主題, 按照指定數量挑出下列類型的內容, 並讓使用者確認後生成素材:
 
@@ -45,6 +47,7 @@ B. **測驗前準備** (prepare)
 按照測驗規模建議挑選數量, 讓使用者勾選確認
 
 C. **考題生成** (generate)
+作業程序請參考 prompt: #file: .github/prompts/quiz.generate.prompt.md
 
 依據 (B) 的內容, 以及 (A) 的設定, 生成以下文件:
 
@@ -57,6 +60,7 @@ C. **考題生成** (generate)
 
 
 D. **測驗過程** (quiz)
+作業程序請參考 prompt: #file: .github/prompts/quiz.quiz.prompt.md
 
 紙本作業或線上作業皆可
 收回手寫考卷, 或是填玩的線上表單
@@ -65,6 +69,7 @@ D. **測驗過程** (quiz)
 
 
 E. **測驗後評估** (report)
+作業程序請參考 prompt: #file: .github/prompts/quiz.report.prompt.md
 
 輸入表單內容後
 按照答案券分析指引, 替考官產生每個考生的分析報告
